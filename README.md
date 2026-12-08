@@ -10,14 +10,6 @@
 
 Final-year Master's student, specializing in **Artificial Intelligence**. **Data & AI Apprentice @ Sanofi**: I work on Agentic AI and Capacity & Planning, and build the apps and dashboards around them.
 
-### currently working on
-
-```
-▸ Agentic AI                       — building software with AI agents
-▸ Capacity & Planning app          — React, FastAPI & Azure
-▸ Power BI dashboards              — interactive reporting & business intelligence
-```
-
 ### stack
 
 ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=3776AB)
