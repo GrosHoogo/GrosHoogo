@@ -2,47 +2,38 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=4000&pause=2000&color=FFFFFF&center=true&vCenter=true&width=500&height=50&lines=Hugo.)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=15&duration=2200&pause=900&color=666666&center=true&vCenter=true&width=500&height=24&lines=Data+%26+AI+Apprentice+%40+Sanofi;Agentic+AI+%C2%B7+Capacity+%26+Planning;MSc+in+AI+%C2%B7+Lyon%2C+France)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=300&size=15&duration=2200&pause=900&color=666666&center=true&vCenter=true&width=500&height=24&lines=Data+·+AI+·+Agentic+AI;Python+·+React+·+FastAPI+·+Power+BI;Master+2+·+Sanofi+·+Lyon)](https://git.io/typing-svg)
 
 </div>
 
 ### about
 
-**Data & AI Apprentice @ Sanofi** and **Master's student in AI** (final year) at SUPINFO, based in Lyon.
+Final-year Master's student, specializing in **Artificial Intelligence**. **Data & AI Apprentice @ Sanofi**: I work on Agentic AI and Capacity & Planning, and build the apps and dashboards around them.
 
-I work on **Agentic AI** and **Capacity & Planning**, with **Python, React, FastAPI and Power BI**.
+### currently working on
+
+```
+▸ Agentic AI                       — building software with AI agents
+▸ Capacity & Planning app          — React, FastAPI & Azure
+▸ Power BI dashboards              — interactive reporting & business intelligence
+```
 
 ### stack
-
-**data & AI**
 
 ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=3776AB)
 ![SQL](https://img.shields.io/badge/SQL-000?style=flat-square&logo=mysql&logoColor=4479A1)
 ![SparkSQL](https://img.shields.io/badge/SparkSQL-000?style=flat-square&logo=apachespark&logoColor=E25A1C)
-![Pandas](https://img.shields.io/badge/Pandas-000?style=flat-square&logo=pandas&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-000?style=flat-square&logo=pandas&logoColor=150458)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-000?style=flat-square&logo=scikitlearn&logoColor=F7931E)
-![PyTorch](https://img.shields.io/badge/PyTorch-000?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![Snowflake](https://img.shields.io/badge/Snowflake-000?style=flat-square&logo=snowflake&logoColor=29B5E8)
-![Dataiku](https://img.shields.io/badge/Dataiku-000?style=flat-square&logo=dataiku&logoColor=2AB1AC)
-![Power BI](https://img.shields.io/badge/Power%20BI-000?style=flat-square)
-
-**apps**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi&logoColor=009688)
+![Jupyter](https://img.shields.io/badge/Jupyter-000?style=flat-square&logo=jupyter&logoColor=F37626)
+![Power BI](https://img.shields.io/badge/Power%20BI-000?style=flat-square&logo=powerbi&logoColor=F2C811)
+![Excel](https://img.shields.io/badge/Excel-000?style=flat-square&logo=microsoftexcel&logoColor=217346)
+![Plotly](https://img.shields.io/badge/Plotly-000?style=flat-square&logo=plotly&logoColor=3F4F75)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-000?style=flat-square&logo=python&logoColor=11557C)
 ![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=61DAFB)
-![Rust](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-000?style=flat-square&logo=tauri&logoColor=24C8DB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=4169E1)
-
-**ship**
-
-![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=2496ED)
-![Azure](https://img.shields.io/badge/Azure-000?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000?style=flat-square&logo=githubactions&logoColor=2088FF)
-![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux&logoColor=FCC624)
-
-### off the keyboard
-
-Photography · hiking & bivouac · motorcycle · Pokémon cards
+![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi&logoColor=009688)
+![REST API](https://img.shields.io/badge/REST%20API-000?style=flat-square&logo=fastapi&logoColor=009688)
+![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=F05032)
+![VS Code](https://img.shields.io/badge/VS%20Code-000?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
 
 <div align="center"><sub><i>building quietly.</i></sub></div>
